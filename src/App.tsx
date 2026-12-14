@@ -1,7 +1,5 @@
 import React from 'react';
 import { Mail, Linkedin, MapPin, Phone, User, Briefcase, GraduationCap, Code, FolderOpen, Award, Globe } from 'lucide-react';
-// نکته مهم: عکس را ایمپورت می‌کنیم تا در بیلد نهایی آدرس‌دهی خراب نشود
-import profileImg from '../public/profile.jpeg'; 
 
 function App() {
   return (
@@ -9,11 +7,11 @@ function App() {
       <div className="max-w-4xl mx-auto bg-white border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-8">
         
         {/* Header Section */}
-        <header className="flex items-center gap-8 mb-12">
+        <header className="flex flex-col items-start sm:flex-row sm:items-center gap-8 mb-12">
           <div className="w-48 h-48 rounded-full border-4 border-black overflow-hidden shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex-shrink-0">
             <img 
-              src={profileImg} 
-              alt="Profile"
+              src={`${import.meta.env.BASE_URL}profile.jpeg`}
+              alt="Reza Ghavipour"
               className="w-full h-full object-cover object-top"
             />
           </div>
@@ -129,12 +127,16 @@ function App() {
               
               <div>
                 <h3 className="text-xl font-bold">Leaner</h3>
-                <p className="text-gray-300 font-semibold">Project Management Platform</p>
+                <p className="text-gray-300 font-semibold">Lead Developer | Laravel, Next.js, TypeScript</p>
                 <ul className="list-disc ml-4 mt-2 text-gray-300">
-                  <li>Contributed as a lead developer to <strong>Leaner</strong>, a project management tool tailored for non-project managers.</li>
-                  <li>Spearheaded the <strong>UI refactor</strong> initiative to enhance user experience and streamline workflows.</li>
-                  <li>Developed and integrated comprehensive <strong>documentation modules</strong> within the platform.</li>
+                  <li>Built a configurable workflow engine with status transition rules, required fields before resolution, and task blocking.</li>
+                  <li>Implemented event-driven automations with queued actions, a rule builder, dry-run previews, and execution logs.</li>
+                  <li>Built a public API with workspace- and flow-scoped keys, key rotation and revocation, and interactive OpenAPI documentation.</li>
+                  <li>Implemented a Model Context Protocol (MCP) server for tasks, comments, and time logs, with AI playbooks, approval queues, and attribution for AI changes.</li>
+                  <li>Implemented roadmap scheduling and forecast confidence, and built the Next.js timeline for epics, sprints, and milestones.</li>
+                  <li>Refactored the board and backlog UI and built a document explorer with folders, templates, and a block editor.</li>
                 </ul>
+                <a href="https://leaner.ir/" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline mt-2 inline-block font-medium">https://leaner.ir/</a>
               </div>
 
             </div>
