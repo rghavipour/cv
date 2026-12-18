@@ -226,9 +226,15 @@ function App() {
               <GraduationCap className="w-6 h-6" />
               <h2 className="text-2xl font-bold">EDUCATION</h2>
             </div>
-            <div>
-              <h3 className="text-xl font-bold">Associate Degree in Software Engineering</h3>
-              <p className="text-gray-300">Montazeri Technical College of Mashhad | Jan 2017 – Jan 2019</p>
+            <div className="grid gap-4">
+              <div>
+                <h3 className="text-xl font-bold">MBA Program (In Progress)</h3>
+                <p className="text-gray-300">College of Ferdowsi University of Mashhad | Expected May–June 2027</p>
+              </div>
+              <div>
+                <h3 className="text-xl font-bold">Associate Degree in Software Engineering</h3>
+                <p className="text-gray-300">Montazeri Technical College of Mashhad | Jan 2017 – Jan 2019</p>
+              </div>
             </div>
           </section>
 
