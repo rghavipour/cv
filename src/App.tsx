@@ -18,7 +18,7 @@ function App() {
           
           <div>
             <h1 className="text-5xl font-bold mb-2">Reza Ghavipour</h1>
-            <h2 className="text-2xl font-semibold text-gray-700 mb-4">Backend Developer & SRE Enthusiast</h2>
+            <h2 className="text-2xl font-semibold text-gray-700 mb-4">Backend Developer</h2>
             <div className="flex flex-col gap-2">
               <div className="flex items-center gap-2">
                 <MapPin className="w-5 h-5" />
@@ -49,7 +49,7 @@ function App() {
               <User className="w-6 h-6" />
               <h2 className="text-2xl font-bold">PROFILE SUMMARY</h2>
             </div>
-            <p>Backend developer with over 3 years of professional experience in building scalable backend systems using Node.js and modern frameworks like NestJS. Proficient in designing RESTful APIs, working with PostgreSQL and Redis, and implementing microservice architectures using message brokers. Strong advocate of clean code, SOLID principles, and team collaboration in Agile environments. Experienced in test-driven development, technical documentation, and applying Site Reliability Engineering (SRE) practices to ensure system resilience.</p>
+            <p>Backend developer with over 3 years of professional experience in building scalable backend systems using Node.js and modern frameworks like NestJS. Proficient in designing RESTful APIs, working with PostgreSQL and Redis, and implementing microservice architectures using message brokers. Strong advocate of clean code, SOLID principles, and team collaboration in Agile environments. Experienced in test-driven development, technical documentation, and improving service reliability.</p>
           </section>
 
           {/* Experience Section */}
@@ -132,7 +132,6 @@ function App() {
                   <li>Built a configurable workflow engine with status transition rules, required fields before resolution, and task blocking.</li>
                   <li>Implemented event-driven automations with queued actions, a rule builder, dry-run previews, and execution logs.</li>
                   <li>Built a public API with workspace- and flow-scoped keys, key rotation and revocation, and interactive OpenAPI documentation.</li>
-                  <li>Implemented a Model Context Protocol (MCP) server for tasks, comments, and time logs, with AI playbooks, approval queues, and attribution for AI changes.</li>
                   <li>Implemented roadmap scheduling and forecast confidence, and built the Next.js timeline for epics, sprints, and milestones.</li>
                   <li>Refactored the board and backlog UI and built a document explorer with folders, templates, and a block editor.</li>
                 </ul>
